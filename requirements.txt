@@ -42,7 +42,7 @@ python-discovery==1.6.4
     # via virtualenv
 pyyaml==6.0
     # via pre-commit
-sqlparse==0.6.0
+sqlparse==0.6.1
     # via django
 toml==0.10.2
     # via pre-commit
